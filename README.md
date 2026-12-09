@@ -4,9 +4,9 @@
 
 适用于 Windows 10 / 11（64 位）。
 
-![重复文件扫描结果](https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QV6Nbd5ZhobGPAx2y8jci3CAnyg)
+![重复文件扫描结果](docs/duplicate-files.png)
 
-![大文件列表](https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BnDebb3CBon6WVxy2S1cElvynUe)
+![大文件列表](docs/large-files.png)
 
 ## 它能做什么
 
